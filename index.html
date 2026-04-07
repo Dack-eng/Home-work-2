@@ -3,88 +3,221 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Миний танилцуулга</title>
+    <title>Миний Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <nav>
-        <ul>
-            <li><a href="#hero">Нүүр хуудас</a></li>
-            <li><a href="#about">Миний талаар</a></li>
-            <li><a href="#skills">Ур чадвар</a></li>
-            <li><a href="#projects">Төслүүд</a></li>
-            <li><a href="#contact">Холбоо барих</a></li>
-        </ul>
+    <nav class="site-nav">
+        <div class="nav-shell">
+            <a class="brand" href="#hero">Portfolio</a>
+            <ul>
+                <li><a href="#hero">Нүүр хуудас</a></li>
+                <li><a href="#about">Миний талаар</a></li>
+                <li><a href="#skills">Ур чадвар</a></li>
+                <li><a href="#projects">Төслүүд</a></li>
+                <li><a href="#contact">Холбоо барих</a></li>
+            </ul>
+        </div>
     </nav>
 
-    <section id="hero">
-        <div class="hero-content">
-            <h1>Миний танилцуулга вэбд тавтай морилно уу</h1>
-            <p>Хөгжүүлэгч / 2026</p>
-            <a href="#projects" class="delgerengui-tovch">Дэлгэрэнгүй үзэх</a>
+    <header id="hero" class="section hero">
+        <div class="section-shell hero-shell">
+            <div class="hero-copy">
+                <span class="eyebrow">Frontend суралцагч • 2026</span>
+                <h1>Өнгө, зураг, бүтэц гурвыг нэг хэмнэлтэй болгосон portfolio.</h1>
+                <p>
+                    HTML ба CSS ашиглан илүү цэвэр, орчин үеийн, харахад таатай
+                    танилцуулгын хуудсыг бүтээж байна.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">Төслүүд үзэх</a>
+                    <a href="#contact" class="btn btn-secondary">Холбогдох</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <strong>3</strong>
+                        <span>Онцолсон төсөл</span>
+                    </div>
+                    <div class="stat-card">
+                        <strong>4</strong>
+                        <span>Суралцаж буй ур чадвар</span>
+                    </div>
+                    <div class="stat-card">
+                        <strong>100%</strong>
+                        <span>Responsive бүтэц</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-photo-frame">
+                    <img
+                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80"
+                        alt="Компьютер болон ажлын ширээ"
+                    >
+                </div>
+                <div class="hero-note">
+                    <span class="note-label">Одоогийн чиглэл</span>
+                    <p>Цэвэр layout, жигд зураг, зөөлөн өнгөний зохицол.</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="section-shell">
+            <div class="section-heading">
+                <p class="section-kicker">Миний талаар</p>
+                <h2>Харахад гоё атлаа ойлгомжтой, хэт дүүргэлтгүй web хуудас хийхийг зорьдог.</h2>
+            </div>
+
+            <div class="about-grid">
+                <article class="about-card about-highlight">
+                    <span class="mini-label">Товч танилцуулга</span>
+                    <p>
+                        Би HTML, CSS дээр сууриа бататгаж, spacing, typography,
+                        өнгөний зохицол, зураг ашиглалт дээр илүү анхаарч ажиллаж байна.
+                        Энгийн хуудас байсан ч цэвэрхэн харагдах нь хамгийн чухал гэж үздэг.
+                    </p>
+                    <a href="#projects" class="text-link">Сүүлд хийсэн төслүүдээ үзэх</a>
+                </article>
+
+                <article class="about-card about-details">
+                    <div class="timeline-item">
+                        <span>HTML & CSS</span>
+                        <strong>Практик хийж байгаа</strong>
+                    </div>
+                    <div class="timeline-item">
+                        <span>JavaScript</span>
+                        <strong>Дараагийн шат</strong>
+                    </div>
+                    <div class="timeline-item">
+                        <span>UI/UX</span>
+                        <strong>Өнгө ба бүтэц судалж байна</strong>
+                    </div>
+                    <div class="timeline-item">
+                        <span>Зорилго</span>
+                        <strong>Илүү хүчтэй portfolio бүтээх</strong>
+                    </div>
+                </article>
+            </div>
         </div>
     </section>
 
-    <section id="about">
-        <h2>Миний тухай</h2>
-        <div class="about-content">
-            <img src="https://via.placeholder.com/200" alt="Профайл зураг" class="profile-pic">
-            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dignissimos necessitatibus ipsum totam alias consectetur illum.</p>
-            <a href="#projects">Илүү дэлгэрэнгүйг үзэх</a>
-        </div>
-    </section>
+    <section id="skills" class="section section-soft">
+        <div class="section-shell">
+            <div class="section-heading">
+                <p class="section-kicker">Ур чадвар</p>
+                <h2>Одоогоор төвлөрч сурч байгаа технологиуд</h2>
+            </div>
 
-    <section id="skills">
-        <h2>Миний ур чадвар</h2>
-        <div class="skills-grid">
-            <div class="skill-grid">
-                <h3>HTML & CSS</h3>
-                <p>HTML, CSS ашиглаж portfolio хийсэн</p>
-            </div>
-            <div class="skill-grid">
-                <h3>JavaScript</h3>
-                <p>Удахгүй сурах</p>
-            </div>
-            <div class="skill-grid">
-                <h3>React</h3>
-                <p>Удахгүй сурах</p>
-            </div>
-            <div class="skill-grid">
-                <h3>UI/UX Design</h3>
-                <p>Суралцаж явж байгаа</p>
-            </div>
-        </div>
-    </section>
+            <div class="skills-grid">
+                <article class="skill-card tone-coral">
+                    <span class="skill-number">01</span>
+                    <h3>HTML & CSS</h3>
+                    <p>Responsive layout, section бүтэц, card дизайн, hover эффектүүд.</p>
+                </article>
 
-    <section id="projects">
-        <h2>Төслүүд</h2>
-        <div class="projects-grid">
-            <div class="project-grid">
-                <img src="https://picsum.photos/300/200?random=1" alt="project-1">
-                <h3>Project 1</h3>
-                <p>Lorem ipsum dolor sit amet consectetur.</p>
-            </div>
-            <div class="project-grid">
-                <img src="https://picsum.photos/300/200?random=2" alt="project-2">
-                <h3>Project 2</h3>
-                <p>Lorem ipsum dolor sit amet consectetur.</p>
-            </div>
-            <div class="project-grid">
-                <img src="https://picsum.photos/300/200?random=3" alt="project-3">
-                <h3>Project 3</h3>
-                <p>Lorem ipsum dolor sit amet consectetur.</p>
+                <article class="skill-card tone-teal">
+                    <span class="skill-number">02</span>
+                    <h3>JavaScript</h3>
+                    <p>Интерактив элементүүд нэмж, хуудсаа дараагийн түвшинд гаргах зорилготой.</p>
+                </article>
+
+                <article class="skill-card tone-gold">
+                    <span class="skill-number">03</span>
+                    <h3>React</h3>
+                    <p>Component-based бүтэц рүү шилжихийн тулд суурь ойлголтоо бэлдэж байна.</p>
+                </article>
+
+                <article class="skill-card tone-ink">
+                    <span class="skill-number">04</span>
+                    <h3>UI/UX Design</h3>
+                    <p>Өнгө, typography, зураг, spacing-ийг илүү уялдаатай ашиглаж сурч байна.</p>
+                </article>
             </div>
         </div>
     </section>
 
-    <section id="contact">
-        <h2>Холбоо барих</h2>
-        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sed ipsam nisi ut neque vel voluptatum.</p>
-        <button>Захиа илгээх</button>
+    <section id="projects" class="section">
+        <div class="section-shell">
+            <div class="section-heading split-heading">
+                <div>
+                    <p class="section-kicker">Төслүүд</p>
+                    <h2>Зургуудыг ижил харьцаатай, илүү цэвэр харагддаг card хэлбэрт орууллаа.</h2>
+                </div>
+                <a href="#contact" class="text-link">Шинэ төсөл эхлүүлэх</a>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-media">
+                        <img
+                            src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1200&q=80"
+                            alt="Ногоон байгалийн зурагтай төсөл"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="project-body">
+                        <span class="project-type">Landing Page</span>
+                        <h3>Project 1</h3>
+                        <p>Том зураг, цэвэр текстийн зай, тайван өнгөтэй бүтэц ашигласан.</p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-media">
+                        <img
+                            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80"
+                            alt="Нарны туяатай зурагтай төсөл"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="project-body">
+                        <span class="project-type">Portfolio Layout</span>
+                        <h3>Project 2</h3>
+                        <p>Card-уудын хэмжээ, хүрээ, shadow-г жигдрүүлж илүү premium мэдрэмж өгсөн.</p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-media">
+                        <img
+                            src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1200&q=80"
+                            alt="Хотын гэрлэн зурагтай төсөл"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="project-body">
+                        <span class="project-type">Showcase Page</span>
+                        <h3>Project 3</h3>
+                        <p>Зураг бүр ижил ratio-тай тул бүх project нэг түвшинд, эмх цэгцтэй харагдана.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
     </section>
 
-    <footer>
-        <p>&copy; 2026 Миний танилцуулга. Бүх эрх хуулиар хамгаалагдсан.</p>
+    <section id="contact" class="section">
+        <div class="section-shell">
+            <div class="contact-card">
+                <div class="contact-copy">
+                    <p class="section-kicker contact-kicker">Холбоо барих</p>
+                    <h2>Санал, шүүмж, эсвэл шинэ ажил эхлүүлэх бол энэ portfolio-оор дамжуулан надтай холбогдоорой.</h2>
+                </div>
+                <div class="contact-actions">
+                    <a href="#hero" class="btn btn-light">Дээш очих</a>
+                    <a href="#projects" class="btn btn-outline-light">Төслүүд дахин үзэх</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Миний portfolio. Бүх эрх хуулиар хамгаалагдсан.</p>
     </footer>
 </body>
 </html>
